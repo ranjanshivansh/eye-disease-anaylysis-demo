@@ -24,3 +24,14 @@ RUN
   pip install -r requirements.txt
   uvicorn app:app --port 8000        then open http://localhost:8000
   Front end is already built (backend\static). To change it: cd frontend, npm install, npm run build.
+
+
+## Citation
+
+```bibtex
+@misc{edda2026,
+  title  = {EDDA: Eye Disease Detection and Analysis},
+  author = {Ranjan, Shivansh and Siddharth, Bisu},
+  year   = {2026}
+}
+```
