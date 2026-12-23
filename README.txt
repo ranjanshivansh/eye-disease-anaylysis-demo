@@ -26,12 +26,9 @@ RUN
   Front end is already built (backend\static). To change it: cd frontend, npm install, npm run build.
 
 
-## Citation
-
-```bibtex
-@misc{edda2026,
-  title  = {EDDA: Eye Disease Detection and Analysis},
-  author = {Ranjan, Shivansh and Siddharth, Bisu},
-  year   = {2026}
-}
-```
+CITATION
+      @misc{edda2026,
+        title  = {EDDA: Eye Disease Detection and Analysis},
+        author = {Shivansh Ranjan and Bisu Siddharth},
+        year   = {2026}
+      }
